@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الدعاء والصلاة على النبي | مؤسس: الباشمهندس يوسف حسن</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #0c3b2e;
+            --secondary-color: #1a5c4a;
+            --accent-color: #FFD166;
+            --text-color: #f5f5f5;
+            --card-bg: rgba(255, 255, 255, 0.07);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+            line-height: 1.8;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 25px 0;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .site-description {
+            font-size: 1.3rem;
+            color: #b8e0d4;
+            margin-bottom: 15px;
+        }
+
+        /* قسم المؤسس */
+        .founder-section {
+            background: linear-gradient(to right, rgba(255, 209, 102, 0.1), rgba(26, 92, 74, 0.3));
+            border-radius: 15px;
+            padding: 18px;
+            margin: 20px auto;
+            max-width: 800px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-right: 5px solid var(--accent-color);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            flex-wrap: wrap;
+        }
+
+        .founder-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+        }
+
+        .founder-icon {
+            font-size: 2.2rem;
+            color: var(--accent-color);
+        }
+
+        .founder-details h3 {
+            font-size: 1.6rem;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+        }
+
+        .founder-details p {
+            font-size: 1.2rem;
+            color: #ffffff;
+        }
+
+        .contact-info {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 8px 15px;
+            margin-top: 8px;
+            text-align: center;
+        }
+
+        .contact-info i {
+            color: var(--accent-color);
+            margin-left: 8px;
+        }
+
+        /* القسم الرئيسي */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 992px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* قسم الصلاة على النبي */
+        .prayer-section {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(255, 209, 102, 0.3);
+        }
+
+        .prayer-counter {
+            text-align: center;
+            background: linear-gradient(135deg, #2d7a68 0%, #1a5c4a 100%);
+            border-radius: 15px;
+            padding: 22px;
+            margin-bottom: 25px;
+            border: 2px solid var(--accent-color);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .counter-number {
+            font-size: 4.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin: 12px 0;
+            text-shadow: 0 0 20px rgba(255, 209, 102, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .counter-label {
+            font-size: 1.6rem;
+            color: #e6f7f2;
+            margin-bottom: 18px;
+        }
+
+        .prayer-btn {
+            background: linear-gradient(to right, var(--accent-color), #FFB347);
+            color: var(--primary-color);
+            border: none;
+            border-radius: 50px;
+            padding: 16px 35px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 209, 102, 0.4);
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .prayer-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 209, 102, 0.6);
+        }
+
+        /* قسم الأدعية */
+        .dua-section {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-height: 750px;
+            overflow-y: auto;
+        }
+
+        .dua-section::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .dua-section::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+
+        .dua-section::-webkit-scrollbar-thumb {
+            background: var(--accent-color);
+            border-radius: 10px;
+        }
+
+        .dua-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .dua-tab {
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: #b8e0d4;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .dua-tab.active {
+            background: var(--accent-color);
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .dua-tab:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .dua-category {
+            display: none;
+        }
+
+        .dua-category.active {
+            display: block;
+        }
+
+        .dua-item {
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 15px;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-right: 5px solid #2d7a68;
+            transition: all 0.3s ease;
+        }
+
+        .dua-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateX(-5px);
+        }
+
+        .dua-text {
+            font-size: 1.7rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .dua-reference {
+            font-size: 1.1rem;
+            color: #b8e0d4;
+            text-align: left;
+            font-style: italic;
+        }
+
+        /* لوحة التحكم */
+        .admin-panel {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .admin-btn {
+            background: rgba(220, 53, 69, 0.9);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 55px;
+            height: 55px;
+            font-size: 1.4rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .admin-btn:hover {
+            background: rgba(220, 53, 69, 1);
+            transform: scale(1.1);
+        }
+
+        .admin-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .admin-content {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            width: 90%;
+            max-width: 750px;
+            max-height: 85vh;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+            overflow-y: auto;
+            border: 2px solid var(--accent-color);
+        }
+
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .admin-title {
+            font-size: 2rem;
+            color: var(--accent-color);
+        }
+
+        .close-admin {
+            background: transparent;
+            color: white;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .close-admin:hover {
+            color: var(--accent-color);
+        }
+
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 18px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            color: var(--accent-color);
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: #b8e0d4;
+        }
+
+        .users-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 18px;
+        }
+
+        .users-table th {
+            background: rgba(255, 209, 102, 0.2);
+            color: var(--accent-color);
+            padding: 12px;
+            text-align: right;
+            font-size: 1.1rem;
+        }
+
+        .users-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: right;
+        }
+
+        .users-table tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* الأزرار الأخرى */
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 50px;
+            padding: 10px 25px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .action-btn:hover {
+            background: rgba(255, 209, 102, 0.2);
+        }
+
+        .achievement {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 1.1rem;
+            color: #b8e0d4;
+        }
+
+        .achievement i {
+            color: var(--accent-color);
+            margin-right: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 0;
+            border-top: 2px solid rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+            color: #b8e0d4;
+            font-size: 1rem;
+        }
+
+        .footer-founder {
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 8px;
+        }
+
+        /* إشعارات الإنجاز */
+        .achievement-badge {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: linear-gradient(135deg, var(--accent-color), #FFB347);
+            color: var(--primary-color);
+            padding: 18px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            z-index: 1001;
+            text-align: center;
+            max-width: 380px;
+            animation: popIn 0.5s ease;
+        }
+
+        @keyframes popIn {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0; }
+            100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+        }
+
+        .badge-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .badge-desc {
+            font-size: 1.2rem;
+        }
+
+        /* إشعارات أخرى */
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(40, 167, 69, 0.9);
+            color: white;
+            padding: 12px 22px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            display: none;
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* نص الصلاة */
+        .prayer-text {
+            font-size: 2rem;
+            text-align: center;
+            color: #ffffff;
+            line-height: 1.8;
+            margin: 25px 0;
+            padding: 18px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            border-right: 5px solid var(--accent-color);
+        }
+
+        .hadith-text {
+            margin-top: 12px;
+            color: #b8e0d4;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- لوحة التحكم -->
+    <div class="admin-panel">
+        <button class="admin-btn" id="adminBtn">
+            <i class="fas fa-user-shield"></i>
+        </button>
+    </div>
+
+    <!-- نافذة التحكم -->
+    <div class="admin-modal" id="adminModal">
+        <div class="admin-content">
+            <div class="admin-header">
+                <h2 class="admin-title"><i class="fas fa-user-shield"></i> لوحة التحكم</h2>
+                <button class="close-admin" id="closeAdmin">&times;</button>
+            </div>
+            
+            <div class="admin-stats">
+                <div class="stat-box">
+                    <div class="stat-label">إجمالي الصلوات</div>
+                    <div class="stat-number" id="totalPrayers">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">عدد الزوار</div>
+                    <div class="stat-number" id="totalVisitors">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">المستخدمون النشطون</div>
+                    <div class="stat-number" id="activeUsers">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">أعلى عدد صلوات</div>
+                    <div class="stat-number" id="maxPrayers">0</div>
+                </div>
+            </div>
+            
+            <h3 style="color: var(--accent-color); margin-bottom: 12px;">سجل الزوار</h3>
+            <div style="overflow-x: auto;">
+                <table class="users-table" id="usersTable">
+                    <thead>
+                        <tr>
+                            <th>اسم المستخدم</th>
+                            <th>عدد الصلوات</th>
+                            <th>آخر زيارة</th>
+                            <th>نوع الجهاز</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                        <!-- سيتم ملؤها بالبيانات من JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="action-buttons" style="margin-top: 25px;">
+                <button class="action-btn" id="exportData">
+                    <i class="fas fa-download"></i> تصدير البيانات
+                </button>
+                <button class="action-btn" id="clearData">
+                    <i class="fas fa-trash"></i> حذف البيانات
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- الإشعارات -->
+    <div class="notification" id="notification"></div>
+
+    <!-- إشعار الإنجاز -->
+    <div class="achievement-badge" id="achievementBadge">
+        <div class="badge-title">مبارك! إنجاز جديد</div>
+        <div class="badge-desc" id="badgeMessage"></div>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-mosque"></i> موقع الدعاء والصلاة على النبي</h1>
+            <p class="site-description">موقع للذكر والدعاء وزيادة الأجر بمشاركة الصلاة على النبي ﷺ</p>
+            
+            <div class="founder-section">
+                <div class="founder-info">
+                    <i class="fas fa-user-tie founder-icon"></i>
+                    <div class="founder-details">
+                        <h3>مؤسس الموقع</h3>
+                        <p>الباشمهندس يوسف حسن</p>
+                        <div class="contact-info">
+                            <i class="fas fa-phone"></i>
+                            <span>رقم الهاتف: 01023155515</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="founder-quote">
+                    <p style="font-style: italic; color: #b8e0d4; font-size: 1.1rem;">
+                        "هدفنا خدمة ديننا الحنيف وتسهيل الوصول إلى الأدعية والأذكار الصحيحة"
+                    </p>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- قسم الصلاة على النبي -->
+            <section class="prayer-section">
+                <h2 class="section-title"><i class="fas fa-star"></i> الصلاة على النبي ﷺ</h2>
+                
+                <div class="prayer-counter">
+                    <div class="counter-label">عدد مرات الصلاة على النبي ﷺ</div>
+                    <div class="counter-number" id="counter">0</div>
+                    <button class="prayer-btn" id="prayerButton">
+                        <i class="fas fa-hands-praying"></i> اضغط للصلاة على النبي ﷺ
+                    </button>
+                    <p class="hadith-text">
+                        قال رسول الله ﷺ: "من صلى علي صلاة واحدة صلى الله عليه عشرًا"
+                    </p>
+                </div>
+                
+                <div class="prayer-text">
+                    اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="action-btn" id="resetButton">
+                        <i class="fas fa-rotate-left"></i> إعادة العداد
+                    </button>
+                    <button class="action-btn" id="shareButton">
+                        <i class="fas fa-share"></i> مشاركة الإنجاز
+                    </button>
+                </div>
+                
+                <div class="achievement">
+                    <i class="fas fa-trophy"></i> 
+                    <span id="achievementText">تابع الصلاة على النبي ﷺ لتحقيق الإنجازات</span>
+                </div>
+            </section>
+            
+            <!-- قسم الأدعية -->
+            <section class="dua-section">
+                <h2 class="section-title"><i class="fas fa-hands-praying"></i> الأدعية المأثورة</h2>
+                
+                <div class="dua-tabs">
+                    <button class="dua-tab active" data-category="quran">أدعية القرآن</button>
+                    <button class="dua-tab" data-category="sunnah">أدعية السنة</button>
+                    <button class="dua-tab" data-category="morning">أذكار الصباح</button>
+                    <button class="dua-tab" data-category="evening">أذكار المساء</button>
+                </div>
+                
+                <!-- أدعية القرآن -->
+                <div class="dua-category active" id="quran-duas">
+                    <div class="dua-item">
+                        <div class="dua-text">رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ</div>
+                        <div class="dua-reference">سورة البقرة - الآية 127</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ</div>
+                        <div class="dua-reference">سورة البقرة - الآية 128</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
+                        <div class="dua-reference">سورة البقرة - الآية 201</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ</div>
+                        <div class="dua-reference">سورة إبراهيم - الآية 40</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ</div>
+                        <div class="dua-reference">سورة الحشر - الآية 10</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَل لِّي مِن لَّدُنكَ سُلْطَانًا نَّصِيرًا</div>
+                        <div class="dua-reference">سورة الإسراء - الآية 80</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَّبِّ زِدْنِي عِلْمًا</div>
+                        <div class="dua-reference">سورة طه - الآية 114</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي يَفْقَهُوا قَوْلِي</div>
+                        <div class="dua-reference">سورة طه - الآية 25-28</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ</div>
+                        <div class="dua-reference">سورة البقرة - الآية 250</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ</div>
+                        <div class="dua-reference">سورة البقرة - الآية 286</div>
+                    </div>
+                </div>
+                
+                <!-- أدعية السنة -->
+                <div class="dua-category" id="sunnah-duas">
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً</div>
+                        <div class="dua-reference">سنن ابن ماجه</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ</div>
+                        <div class="dua-reference">سنن أبي داود</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ</div>
+                        <div class="dua-reference">صحيح البخاري</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ</div>
+                        <div class="dua-reference">سنن ابن ماجه</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ</div>
+                        <div class="dua-reference">سنن أبي داود</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا</div>
+                        <div class="dua-reference">صحيح مسلم</div>
+                    </div>
+                </div>
+                
+                <!-- أذكار الصباح -->
+                <div class="dua-category" id="morning-duas">
+                    <div class="dua-item">
+                        <div class="dua-text">أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</div>
+                        <div class="dua-reference">أذكار الصباح</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ</div>
+                        <div class="dua-reference">سنن الترمذي</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ</div>
+                        <div class="dua-reference">صحيح البخاري</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ: عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ</div>
+                        <div class="dua-reference">صحيح مسلم</div>
+                    </div>
+                </div>
+                
+                <!-- أذكار المساء -->
+                <div class="dua-category" id="evening-duas">
+                    <div class="dua-item">
+                        <div class="dua-text">أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</div>
+                        <div class="dua-reference">أذكار المساء</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ</div>
+                        <div class="dua-reference">سنن الترمذي</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي</div>
+                        <div class="dua-reference">سنن أبي داود</div>
+                    </div>
+                    <div class="dua-item">
+                        <div class="dua-text">اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ</div>
+                        <div class="dua-reference">سنن أبي داود</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>جميع الحقوق محفوظة © 2023 موقع الدعاء والصلاة على النبي</p>
+            <p class="footer-founder">مؤسس الموقع: الباشمهندس يوسف حسن - تليفون: 01023155515</p>
+            <p>تم التطوير بدقة وإخلاص لخدمة ديننا الحنيف</p>
+        </footer>
+    </div>
+
+    <script>
+        // العناصر الرئيسية
+        const counterElement = document.getElementById('counter');
+        const prayerButton = document.getElementById('prayerButton');
+        const resetButton = document.getElementById('resetButton');
+        const shareButton = document.getElementById('shareButton');
+        const achievementText = document.getElementById('achievementText');
+        const achievementBadge = document.getElementById('achievementBadge');
+        const badgeMessage = document.getElementById('badgeMessage');
+        const notification = document.getElementById('notification');
+        
+        // إدارة التبويبات
+        const duaTabs = document.querySelectorAll('.dua-tab');
+        const duaCategories = document.querySelectorAll('.dua-category');
+        
+        // بيانات التحكم
+        const adminBtn = document.getElementById('adminBtn');
+        const adminModal = document.getElementById('adminModal');
+        const closeAdmin = document.getElementById('closeAdmin');
+        const totalPrayersElement = document.getElementById('totalPrayers');
+        const totalVisitorsElement = document.getElementById('totalVisitors');
+        const activeUsersElement = document.getElementById('activeUsers');
+        const maxPrayersElement = document.getElementById('maxPrayers');
+        const usersTableBody = document.getElementById('usersTableBody');
+        const exportDataBtn = document.getElementById('exportData');
+        const clearDataBtn = document.getElementById('clearData');
+        
+        // توليد بصمة فريدة للمستخدم
+        let userId = localStorage.getItem('userId');
+        if (!userId) {
+            userId = 'user_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+            localStorage.setItem('userId', userId);
+        }
+        
+        // بيانات المستخدم الحالي
+        let userName = localStorage.getItem('userName') || 'مستخدم ' + userId.substring(0, 6);
+        let userPrayers = parseInt(localStorage.getItem('userPrayers')) || 0;
+        let userLastVisit = localStorage.getItem('userLastVisit') || new Date().toLocaleString();
+        
+        // بيانات جميع المستخدمين
+        let allUsers = JSON.parse(localStorage.getItem('allUsers')) || {};
+        
+        // تحديث بيانات المستخدم الحالي
+        allUsers[userId] = {
+            name: userName,
+            prayers: userPrayers,
+            lastVisit: new Date().toLocaleString(),
+            device: detectDevice()
+        };
+        
+        // حفظ البيانات
+        localStorage.setItem('allUsers', JSON.stringify(allUsers));
+        
+        // تحديث العداد
+        counterElement.textContent = userPrayers;
+        
+        // تحديث نص الإنجاز
+        updateAchievementText();
+        
+        // تحديث إحصائيات لوحة التحكم
+        updateAdminStats();
+        
+        // أحداث التبويبات
+        duaTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // إزالة النشاط من جميع التبويبات
+                duaTabs.forEach(t => t.classList.remove('active'));
+                // إضافة النشاط للتبويب المختار
+                tab.classList.add('active');
+                
+                // إخفاء جميع الأقسام
+                duaCategories.forEach(category => category.classList.remove('active'));
+                
+                // إظهار القسم المختار
+                const categoryId = tab.getAttribute('data-category');
+                document.getElementById(categoryId + '-duas').classList.add('active');
+            });
+        });
+        
+        // حدث الضغط على زر الصلاة
+        prayerButton.addEventListener('click', function() {
+            // زيادة العداد
+            userPrayers++;
+            counterElement.textContent = userPrayers;
+            
+            // حفظ بيانات المستخدم
+            localStorage.setItem('userPrayers', userPrayers);
+            
+            // تحديث بيانات المستخدم في السجل العام
+            allUsers[userId] = {
+                name: userName,
+                prayers: userPrayers,
+                lastVisit: new Date().toLocaleString(),
+                device: detectDevice()
+            };
+            localStorage.setItem('allUsers', JSON.stringify(allUsers));
+            
+            // تحديث إحصائيات لوحة التحكم
+            updateAdminStats();
+            
+            // تأثيرات بصرية
+            prayerButton.innerHTML = '<i class="fas fa-hands-praying"></i> بارك الله فيك! تمت الصلاة على النبي ﷺ';
+            prayerButton.style.background = 'linear-gradient(to right, #4CAF50, #2E7D32)';
+            
+            // تحديث نص الإنجاز
+            updateAchievementText();
+            
+            // عرض إشعار إنجاز عند أرقام محددة
+            showAchievementBadge();
+            
+            // العودة إلى الحالة الأصلية بعد ثانية
+            setTimeout(() => {
+                prayerButton.innerHTML = '<i class="fas fa-hands-praying"></i> اضغط للصلاة على النبي ﷺ';
+                prayerButton.style.background = 'linear-gradient(to right, var(--accent-color), #FFB347)';
+            }, 1500);
+            
+            // تأثير رفع العدد
+            counterElement.style.transform = 'scale(1.2)';
+            counterElement.style.color = '#4CAF50';
+            setTimeout(() => {
+                counterElement.style.transform = 'scale(1)';
+                counterElement.style.color = 'var(--accent-color)';
+            }, 300);
+            
+            // إظهار إشعار
+            showNotification('تمت الصلاة على النبي ﷺ بنجاح!');
+        });
+        
+        // حدث إعادة الضبط
+        resetButton.addEventListener('click', function() {
+            if (confirm('هل أنت متأكد من إعادة العداد إلى الصفر؟')) {
+                userPrayers = 0;
+                counterElement.textContent = userPrayers;
+                localStorage.setItem('userPrayers', userPrayers);
+                
+                // تحديث بيانات المستخدم
+                allUsers[userId].prayers = 0;
+                localStorage.setItem('allUsers', JSON.stringify(allUsers));
+                
+                updateAchievementText();
+                updateAdminStats();
+                
+                // تأثير عند الإعادة
+                resetButton.innerHTML = '<i class="fas fa-check"></i> تمت الإعادة بنجاح';
+                resetButton.style.background = '#4CAF50';
+                resetButton.style.color = '#fff';
+                
+                setTimeout(() => {
+                    resetButton.innerHTML = '<i class="fas fa-rotate-left"></i> إعادة العداد';
+                    resetButton.style.background = '';
+                    resetButton.style.color = '';
+                }, 1500);
+                
+                showNotification('تم إعادة العداد إلى الصفر');
+            }
+        });
+        
+        // حدث مشاركة الإنجاز
+        shareButton.addEventListener('click', function() {
+            const shareText = `لقد صليت على النبي ﷺ ${userPrayers} مرة! إنضم إلي في موقع الدعاء والصلاة على النبي`;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: 'إنجاز الصلاة على النبي ﷺ',
+                    text: shareText,
+                    url: window.location.href
+                });
+            } else {
+                // نسخ إلى الحافظة
+                navigator.clipboard.writeText(shareText + '\n' + window.location.href)
+                    .then(() => {
+                        showNotification('تم نسخ الإنجاز للحافظة!');
+                    });
+            }
+        });
+        
+        // تحديث نص الإنجاز بناءً على العدد
+        function updateAchievementText() {
+            if (userPrayers >= 1000) {
+                achievementText.innerHTML = '<i class="fas fa-crown"></i> إنجاز متميز! وصلت إلى ' + userPrayers + ' صلاة على النبي ﷺ';
+            } else if (userPrayers >= 500) {
+                achievementText.innerHTML = '<i class="fas fa-award"></i> ممتاز! ' + userPrayers + ' صلاة على النبي ﷺ';
+            } else if (userPrayers >= 100) {
+                achievementText.innerHTML = '<i class="fas fa-star"></i> جيد جداً! ' + userPrayers + ' صلاة على النبي ﷺ';
+            } else if (userPrayers >= 50) {
+                achievementText.innerHTML = '<i class="fas fa-thumbs-up"></i> أحسنت! ' + userPrayers + ' صلاة على النبي ﷺ';
+            } else if (userPrayers >= 10) {
+                achievementText.innerHTML = '<i class="fas fa-seedling"></i> بداية طيبة! ' + userPrayers + ' صلاة على النبي ﷺ';
+            } else {
+                achievementText.innerHTML = '<i class="fas fa-trophy"></i> تابع الصلاة على النبي ﷺ لتحقيق الإنجازات';
+            }
+        }
+        
+        // عرض إشعار الإنجاز عند أرقام محددة
+        function showAchievementBadge() {
+            let showBadge = false;
+            let message = '';
+            
+            if (userPrayers === 10) {
+                showBadge = true;
+                message = 'أحسنت! لقد صليت على النبي ﷺ 10 مرات. استمر في هذا العمل الصالح.';
+            } else if (userPrayers === 50) {
+                showBadge = true;
+                message = 'ممتاز! وصلت إلى 50 صلاة على النبي ﷺ. جعله الله في ميزان حسناتك.';
+            } else if (userPrayers === 100) {
+                showBadge = true;
+                message = 'رائع! 100 صلاة على النبي ﷺ. هذا إنجاز يستحق الفخر.';
+            } else if (userPrayers === 500) {
+                showBadge = true;
+                message = 'مذهل! 500 صلاة على النبي ﷺ. بارك الله فيك وأعانك على الذكر.';
+            } else if (userPrayers === 1000) {
+                showBadge = true;
+                message = 'إنجاز مذهل! 1000 صلاة على النبي ﷺ. جعلك الله من الذاكرين الشاكرين.';
+            } else if (userPrayers % 100 === 0 && userPrayers > 0) {
+                showBadge = true;
+                message = 'تهانينا! ' + userPrayers + ' صلاة على النبي ﷺ. استمر في زيادة الأجر.';
+            }
+            
+            if (showBadge) {
+                badgeMessage.textContent = message;
+                achievementBadge.style.display = 'block';
+                
+                // إخفاء الإشعار تلقائياً بعد 5 ثوان
+                setTimeout(() => {
+                    achievementBadge.style.display = 'none';
+                }, 5000);
+            }
+        }
+        
+        // إغلاق إشعار الإنجاز بالنقر عليه
+        achievementBadge.addEventListener('click', function() {
+            achievementBadge.style.display = 'none';
+        });
+        
+        // كشف نوع الجهاز
+        function detectDevice() {
+            const ua = navigator.userAgent;
+            if (/Mobile|Android|iP(hone|od)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)/.test(ua)) {
+                return 'جوال';
+            }
+            return 'كمبيوتر';
+        }
+        
+        // تحديث إحصائيات لوحة التحكم
+        function updateAdminStats() {
+            const users = Object.values(allUsers);
+            
+            // إجمالي الصلوات
+            const totalPrayers = users.reduce((sum, user) => sum + (user.prayers || 0), 0);
+            totalPrayersElement.textContent = totalPrayers;
+            
+            // عدد الزوار
+            totalVisitorsElement.textContent = users.length;
+            
+            // المستخدمون النشطون (زاروا في آخر 7 أيام)
+            const weekAgo = new Date();
+            weekAgo.setDate(weekAgo.getDate() - 7);
+            const activeUsers = users.filter(user => {
+                const lastVisit = new Date(user.lastVisit);
+                return lastVisit > weekAgo;
+            }).length;
+            activeUsersElement.textContent = activeUsers;
+            
+            // أعلى عدد صلوات
+            const maxPrayers = Math.max(...users.map(user => user.prayers || 0), 0);
+            maxPrayersElement.textContent = maxPrayers;
+            
+            // تحديث جدول المستخدمين
+            updateUsersTable();
+        }
+        
+        // تحديث جدول المستخدمين
+        function updateUsersTable() {
+            const users = Object.values(allUsers);
+            usersTableBody.innerHTML = '';
+            
+            // ترتيب المستخدمين حسب عدد الصلوات (من الأعلى للأدنى)
+            users.sort((a, b) => b.prayers - a.prayers);
+            
+            users.forEach(user => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${user.name}</td>
+                    <td>${user.prayers || 0}</td>
+                    <td>${user.lastVisit}</td>
+                    <td>${user.device || 'غير معروف'}</td>
+                `;
+                usersTableBody.appendChild(row);
+            });
+        }
+        
+        // فتح وإغلاق لوحة التحكم
+        adminBtn.addEventListener('click', () => {
+            adminModal.style.display = 'flex';
+        });
+        
+        closeAdmin.addEventListener('click', () => {
+            adminModal.style.display = 'none';
+        });
+        
+        // إغلاق لوحة التحكم بالنقر خارجها
+        window.addEventListener('click', (e) => {
+            if (e.target === adminModal) {
+                adminModal.style.display = 'none';
+            }
+        });
+        
+        // تصدير البيانات
+        exportDataBtn.addEventListener('click', () => {
+            const dataStr = JSON.stringify(allUsers, null, 2);
+            const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+            
+            const exportFileDefaultName = 'بيانات-موقع-الدعاء.json';
+            
+            const linkElement = document.createElement('a');
+            linkElement.setAttribute('href', dataUri);
+            linkElement.setAttribute('download', exportFileDefaultName);
+            linkElement.click();
+            
+            showNotification('تم تصدير البيانات بنجاح');
+        });
+        
+        // حذف البيانات
+        clearDataBtn.addEventListener('click', () => {
+            if (confirm('هل أنت متأكد من حذف جميع بيانات المستخدمين؟ هذا الإجراء لا يمكن التراجع عنه.')) {
+                localStorage.removeItem('allUsers');
+                allUsers = {};
+                updateAdminStats();
+                showNotification('تم حذف جميع البيانات');
+            }
+        });
+        
+        // إظهار إشعار
+        function showNotification(message) {
+            notification.textContent = message;
+            notification.style.display = 'block';
+            
+            setTimeout(() => {
+                notification.style.display = 'none';
+            }, 3000);
+        }
+        
+        // تحديث بيانات الزيارة عند تحميل الصفحة
+        window.addEventListener('load', () => {
+            // تحديث وقت الزيارة الأخيرة
+            userLastVisit = new Date().toLocaleString();
+            localStorage.setItem('userLastVisit', userLastVisit);
+            
+            // تحديث بيانات المستخدم
+            allUsers[userId].lastVisit = userLastVisit;
+            localStorage.setItem('allUsers', JSON.stringify(allUsers));
+            
+            // تحديث إحصائيات لوحة التحكم
+            updateAdminStats();
+        });
+    </script>
+</body>
+</html>
